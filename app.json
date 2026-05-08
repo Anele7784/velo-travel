@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Velo Travel",
+    "slug": "velo-travel",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.velotravel.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Allow Velo to access photos for sharing travel moments.",
+        "NSCameraUsageDescription": "Allow Velo to use your camera to capture travel moments.",
+        "NSLocationWhenInUseUsageDescription": "Allow Velo to use your location to find nearby travel inspiration."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0A0F"
+      },
+      "package": "com.velotravel.app",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0A0A0F"
+        }
+      ]
+    ],
+    "scheme": "velo",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
